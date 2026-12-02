@@ -2,7 +2,7 @@
 site_name = "TestBouncingRectsWidget"
 site_url = "https://richelbilderbeek.github.io/TestBouncingRectsWidget/"
 repo_url = "https://github.com/richelbilderbeek/TestBouncingRectsWidget"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
